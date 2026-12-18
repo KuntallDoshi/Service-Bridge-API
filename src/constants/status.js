@@ -1,0 +1,84 @@
+module.exports = {
+  // AMC Contract Status
+  AMC_STATUS: {
+    DRAFT: 'DRAFT',
+    ACTIVE: 'ACTIVE',
+    EXPIRING: 'EXPIRING',
+    EXPIRED: 'EXPIRED',
+    SUSPENDED: 'SUSPENDED',
+    CANCELLED: 'CANCELLED',
+    RENEWED: 'RENEWED',
+    CLOSED: 'CLOSED'
+  },
+
+  // Payment Status
+  PAYMENT_STATUS: {
+    PENDING: 'PENDING',
+    PARTIAL: 'PARTIAL',
+    PAID: 'PAID',
+    OVERDUE: 'OVERDUE',
+    REFUNDED: 'REFUNDED',
+    CANCELLED: 'CANCELLED'
+  },
+
+  // Service Schedule Status
+  SCHEDULE_STATUS: {
+    PLANNED: 'PLANNED',
+    DUE: 'DUE',
+    JOB_CREATED: 'JOB_CREATED',
+    RESCHEDULED: 'RESCHEDULED',
+    COMPLETED: 'COMPLETED',
+    SKIPPED: 'SKIPPED',
+    CANCELLED: 'CANCELLED'
+  },
+
+  // Service Job / Request Status
+  JOB_STATUS: {
+    CREATED: 'CREATED',
+    ASSIGNED: 'ASSIGNED',
+    ACCEPTED: 'ACCEPTED',
+    EN_ROUTE: 'EN_ROUTE',
+    IN_PROGRESS: 'IN_PROGRESS',
+    ON_HOLD: 'ON_HOLD',
+    COMPLETED: 'COMPLETED',
+    CANCELLED: 'CANCELLED',
+    REOPENED: 'REOPENED'
+  },
+
+  // Job Priority
+  JOB_PRIORITY: {
+    LOW: 'LOW',
+    NORMAL: 'NORMAL',
+    HIGH: 'HIGH',
+    URGENT: 'URGENT'
+  },
+
+  // Job Type
+  JOB_TYPE: {
+    AMC_SERVICE: 'AMC_SERVICE',
+    COMPLAINT: 'COMPLAINT',
+    REPAIR: 'REPAIR',
+    INSTALLATION: 'INSTALLATION',
+    INSPECTION: 'INSPECTION',
+    OTHER: 'OTHER'
+  },
+
+  // Attachment Type
+  ATTACHMENT_TYPE: {
+    AMC_DOCUMENT: 'AMC_DOCUMENT',
+    INVOICE: 'INVOICE',
+    BEFORE_PHOTO: 'BEFORE_PHOTO',
+    AFTER_PHOTO: 'AFTER_PHOTO',
+    SERVICE_DOCUMENT: 'SERVICE_DOCUMENT',
+    SIGNATURE: 'SIGNATURE'
+  },
+
+  // Notification Status
+  NOTIFICATION_STATUS: {
+    QUEUED: 'QUEUED',
+    SENT: 'SENT',
+    DELIVERED: 'DELIVERED',
+    FAILED: 'FAILED',
+    READ: 'READ'
+  }
+};
